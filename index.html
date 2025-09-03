@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ICT Society Junior - Bylaws Presentation</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #111827; /* Dark gray background */
+            color: #f3f4f6;
+        }
+        .slide {
+            display: none;
+            min-height: 450px;
+        }
+        .slide.active {
+            display: flex;
+        }
+        /* Custom transition for smooth slide change effect */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .slide.active {
+            animation: fadeIn 0.5s ease-in-out;
+        }
+        .indicator {
+            transition: background-color 0.3s ease;
+        }
+        .indicator.active {
+            background-color: #EF4444; /* Red color for active indicator */
+        }
+        .btn-nav:disabled {
+            opacity: 0.5;
+            cursor: not-allowed;
+        }
+    </style>
+</head>
+<body class="flex flex-col items-center justify-center min-h-screen p-4 sm:p-6 md:p-8">
+
+    <div id="presentation-container" class="w-full max-w-4xl mx-auto bg-gray-800 rounded-2xl shadow-2xl overflow-hidden">
+        <div class="p-8 sm:p-12 md:p-16">
+            <!-- Slide 1: Title -->
+            <div id="slide-0" class="slide active flex-col items-center justify-center text-center">
+                <div class="flex items-center space-x-4 mb-6">
+                    <svg class="w-16 h-16 text-red-500" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"></path></svg>
+                    <h1 class="text-4xl sm:text-5xl font-bold text-white">ICT Society Junior</h1>
+                </div>
+                <p class="text-xl sm:text-2xl text-gray-300">Bylaws Overview</p>
+                <p class="mt-2 text-lg text-gray-400">School Year 2024-2025</p>
+            </div>
+
+            <!-- Slide 2: Purpose of the Club -->
+            <div id="slide-1" class="slide flex-col justify-center">
+                <h2 class="text-3xl font-bold text-red-400 mb-6">Article II: Purpose of the Club</h2>
+                <ul class="list-disc pl-6 space-y-3 text-lg text-gray-300">
+                    <li>Increase student abilities in Information and Communication Technology (ICT).</li>
+                    <li>Allow students to apply their ICT skills within and outside the school.</li>
+                    <li>Encourage students to help set up ICT resources in classrooms.</li>
+                    <li>Facilitate stronger student-teacher relationships in the ICT department.</li>
+                    <li>Strengthen togetherness among students interested in ICT.</li>
+                    <li>Raise funds for necessary ICT department resources.</li>
+                </ul>
+            </div>
+
+            <!-- Slide 3: Membership -->
+            <div id="slide-2" class="slide flex-col justify-center">
+                 <h2 class="text-3xl font-bold text-red-400 mb-6">Article IV: Membership</h2>
+                 <div class="bg-gray-700 p-6 rounded-lg">
+                    <h3 class="text-2xl font-semibold text-white mb-2">Eligibility</h3>
+                    <p class="text-lg text-gray-300">Membership is open to all Senior High School students currently enrolled in the ICT Strand.</p>
+                    <h3 class="text-2xl font-semibold text-white mt-4 mb-2">Requirement</h3>
+                    <p class="text-lg text-gray-300">Payment of membership dues is required to be an official member.</p>
+                 </div>
+            </div>
+
+            <!-- Slide 4: Officer Duties -->
+            <div id="slide-3" class="slide flex-col justify-center">
+                <h2 class="text-3xl font-bold text-red-400 mb-6">Article VI: Duties & Responsibilities</h2>
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div class="bg-gray-700 p-6 rounded-lg">
+                        <h3 class="text-xl font-semibold text-white mb-3">Club Representative</h3>
+                        <ul class="list-disc pl-5 space-y-2 text-gray-300">
+                            <li>Presides at meetings.</li>
+                            <li>Votes only in case of a tie.</li>
+                            <li>Represents the club.</li>
+                            <li>Appoints committee chairpersons.</li>
+                        </ul>
+                    </div>
+                    <div class="bg-gray-700 p-6 rounded-lg">
+                        <h3 class="text-xl font-semibold text-white mb-3">Club Secretary</h3>
+                        <ul class="list-disc pl-5 space-y-2 text-gray-300">
+                            <li>Records minutes of all meetings.</li>
+                            <li>Keeps and files all club records.</li>
+                            <li>Maintains the membership roster.</li>
+                            <li>Issues meeting notices and correspondence.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 5: Elections -->
+            <div id="slide-4" class="slide flex-col justify-center">
+                <h2 class="text-3xl font-bold text-red-400 mb-6">Article V: Elections</h2>
+                <ul class="list-decimal pl-6 space-y-3 text-lg text-gray-300">
+                    <li>Members in every section shall nominate candidates for Club Representative and Club Secretary.</li>
+                    <li>The nomination and election process will be conducted online.</li>
+                    <li>Officers are elected by a majority vote for each specific office.</li>
+                </ul>
+            </div>
+
+            <!-- Slide 6: Meetings -->
+            <div id="slide-5" class="slide flex-col justify-center">
+                <h2 class="text-3xl font-bold text-red-400 mb-6">Article VII: Meetings</h2>
+                <div class="space-y-4">
+                    <div class="bg-gray-700 p-4 rounded-lg">
+                        <h3 class="font-semibold text-white">Regular Meetings</h3>
+                        <p class="text-gray-300">Shall be held monthly during the regular school year.</p>
+                    </div>
+                    <div class="bg-gray-700 p-4 rounded-lg">
+                        <h3 class="font-semibold text-white">Special Meetings</h3>
+                        <p class="text-gray-300">Can be called by the Club Representative with Executive Committee approval.</p>
+                    </div>
+                    <div class="bg-gray-700 p-4 rounded-lg">
+                        <h3 class="font-semibold text-white">Quorum</h3>
+                        <p class="text-gray-300">A quorum consists of two-thirds (2/3) of the membership to make official decisions.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 7: Amending Bylaws -->
+            <div id="slide-6" class="slide flex-col justify-center">
+                <h2 class="text-3xl font-bold text-red-400 mb-6">Article IX: Amending the Bylaws</h2>
+                 <ul class="list-disc pl-6 space-y-3 text-lg text-gray-300">
+                    <li>The bylaws can be amended by a two-thirds (2/3) majority vote of the club membership.</li>
+                    <li>All members must receive notice of any proposed amendment at least three (3) days before the meeting where the vote will take place.</li>
+                </ul>
+            </div>
+             <!-- Slide 8: Thank you -->
+             <div id="slide-7" class="slide active flex-col items-center justify-center text-center">
+                <h1 class="text-4xl sm:text-5xl font-bold text-white mb-4">Thank You!</h1>
+                <p class="text-xl sm:text-2xl text-gray-300">Any Questions?</p>
+            </div>
+        </div>
+
+        <!-- Navigation -->
+        <div class="bg-gray-900/50 p-4 flex items-center justify-between">
+            <button id="prev-btn" class="btn-nav bg-gray-700 hover:bg-red-600 text-white font-bold py-2 px-4 rounded-lg transition-colors">
+                Previous
+            </button>
+            <div id="slide-indicators" class="flex space-x-2">
+                <!-- Indicators will be generated here by JS -->
+            </div>
+            <button id="next-btn" class="btn-nav bg-gray-700 hover:bg-red-600 text-white font-bold py-2 px-4 rounded-lg transition-colors">
+                Next
+            </button>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const slides = document.querySelectorAll('.slide');
+            const prevBtn = document.getElementById('prev-btn');
+            const nextBtn = document.getElementById('next-btn');
+            const indicatorsContainer = document.getElementById('slide-indicators');
+            let currentSlide = 0;
+
+            // Generate indicators
+            slides.forEach((_, i) => {
+                const indicator = document.createElement('button');
+                indicator.classList.add('indicator', 'w-3', 'h-3', 'rounded-full', 'bg-gray-600', 'hover:bg-red-500');
+                indicator.addEventListener('click', () => showSlide(i));
+                indicatorsContainer.appendChild(indicator);
+            });
+
+            const indicators = indicatorsContainer.querySelectorAll('.indicator');
+
+            function showSlide(index) {
+                // Remove active class from all slides and indicators
+                slides.forEach(slide => slide.classList.remove('active'));
+                indicators.forEach(indicator => indicator.classList.remove('active'));
+
+                // Set new current slide
+                currentSlide = index;
+
+                // Add active class to the current slide and indicator
+                slides[currentSlide].classList.add('active');
+                indicators[currentSlide].classList.add('active');
+
+                // Update button states
+                prevBtn.disabled = currentSlide === 0;
+                nextBtn.disabled = currentSlide === slides.length - 1;
+            }
+
+            // Event Listeners for buttons
+            prevBtn.addEventListener('click', () => {
+                if (currentSlide > 0) {
+                    showSlide(currentSlide - 1);
+                }
+            });
+
+            nextBtn.addEventListener('click', () => {
+                if (currentSlide < slides.length - 1) {
+                    showSlide(currentSlide + 1);
+                }
+            });
+
+            // Initial setup
+            showSlide(0);
+        });
+    </script>
+</body>
+</html>
